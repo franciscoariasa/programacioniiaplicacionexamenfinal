@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<medicos>
+    <medico>
+        <apellido>Alvarez</apellido>
+        <correo>raul_alvarez@gmail.com</correo>
+        <especialidad>cardiólogo</especialidad>
+        <matricula>300</matricula>
+        <nombre>Raul</nombre>
+        <telefono>4399022</telefono>
+    </medico>
+    <medico>
+        <apellido>vustamente</apellido>
+        <correo>j_vustamante</correo>
+        <especialidad>urologo</especialidad>
+        <matricula>301</matricula>
+        <nombre>jachim</nombre>
+        <telefono>8020202</telefono>
+    </medico>
+    <medico>
+        <apellido>Manzanas</apellido>
+        <correo>raul_:manzanas@yahoo.com</correo>
+        <especialidad>pediatra</especialidad>
+        <matricula>302</matricula>
+        <nombre>Raul</nombre>
+        <telefono>82020202</telefono>
+    </medico>
+    <medico>
+        <apellido>Puerta</apellido>
+        <correo>dami_puerta89@yahoo.com</correo>
+        <especialidad>otorrinolaringologo</especialidad>
+        <matricula>3100</matricula>
+        <nombre>Damian</nombre>
+        <telefono>4700102</telefono>
+    </medico>
+    <medico>
+        <apellido>santaella</apellido>
+        <correo>sSantaella@hotmail.es</correo>
+        <especialidad>otorrinolaringologo</especialidad>
+        <matricula>3200</matricula>
+        <nombre>sergio</nombre>
+        <telefono>35002910</telefono>
+    </medico>
+</medicos>

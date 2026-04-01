@@ -1,0 +1,5 @@
+el archivo que dice clinicaConUnaRelación en extensión sql sólo tiene las tablas creadas 
+embebidas en código.
+
+Los demás sql tienen las tablas obrassociales, afiliaciones y prestaciones, 
+que no formarán parte del sistema.

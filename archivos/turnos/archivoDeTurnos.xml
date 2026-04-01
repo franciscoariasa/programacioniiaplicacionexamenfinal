@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<turnos>
+    <turno>
+        <apellidoMedico>Alvarez</apellidoMedico>
+        <apellidoPaciente>padilla</apellidoPaciente>
+        <codigo>1</codigo>
+        <dni>28000111</dni>
+        <especialidadMedico>cardiólogo</especialidadMedico>
+        <fechaHora>2019-04-20T15:00</fechaHora>
+        <matricula>300</matricula>
+        <motivo>traqueola</motivo>
+        <nombreMedico>Raul</nombreMedico>
+        <nombrePaciente>eliseo</nombrePaciente>
+    </turno>
+    <turno>
+        <apellidoMedico>vustamente</apellidoMedico>
+        <apellidoPaciente>oliva</apellidoPaciente>
+        <codigo>2</codigo>
+        <dni>33500199</dni>
+        <especialidadMedico>urologo</especialidadMedico>
+        <fechaHora>2018-04-13T15:00</fechaHora>
+        <matricula>301</matricula>
+        <motivo>pendicitis</motivo>
+        <nombreMedico>jachim</nombreMedico>
+        <nombrePaciente>yazmin</nombrePaciente>
+    </turno>
+</turnos>

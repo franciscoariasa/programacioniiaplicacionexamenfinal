@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<pacientes>
+    <paciente>
+        <apellido>padilla</apellido>
+        <direccion>catitas 1900</direccion>
+        <dni>28000111</dni>
+        <fechaDeNacimiento>1994-04-14</fechaDeNacimiento>
+        <mutual>osde</mutual>
+        <nombre>eliseo</nombre>
+        <telefono>8200202</telefono>
+    </paciente>
+    <paciente>
+        <apellido>oliva</apellido>
+        <direccion>tucuman 778</direccion>
+        <dni>33500199</dni>
+        <fechaDeNacimiento>2004-05-14</fechaDeNacimiento>
+        <mutual>osep</mutual>
+        <nombre>yazmin</nombre>
+        <telefono>48001002</telefono>
+    </paciente>
+    <paciente>
+        <apellido>damien</apellido>
+        <direccion>chacabuco 1000</direccion>
+        <dni>34000111</dni>
+        <fechaDeNacimiento>1989-06-16</fechaDeNacimiento>
+        <mutual>osplad</mutual>
+        <nombre>matias</nombre>
+        <telefono>8009292</telefono>
+    </paciente>
+</pacientes>

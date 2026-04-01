@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<horariosDeTrabajo>
+    <horarioDeTrabajo>
+        <diaDeTrabajo>martes</diaDeTrabajo>
+        <horaDeEntrada>15:00</horaDeEntrada>
+        <horaDeSalida>22:00</horaDeSalida>
+        <matricula>300</matricula>
+    </horarioDeTrabajo>
+    <horarioDeTrabajo>
+        <diaDeTrabajo>miercoles</diaDeTrabajo>
+        <horaDeEntrada>05:00</horaDeEntrada>
+        <horaDeSalida>17:00</horaDeSalida>
+        <matricula>300</matricula>
+    </horarioDeTrabajo>
+    <horarioDeTrabajo>
+        <diaDeTrabajo>lunes </diaDeTrabajo>
+        <horaDeEntrada>18:00</horaDeEntrada>
+        <horaDeSalida>04:00</horaDeSalida>
+        <matricula>301</matricula>
+    </horarioDeTrabajo>
+    <horarioDeTrabajo>
+        <diaDeTrabajo>sabado</diaDeTrabajo>
+        <horaDeEntrada>21:00</horaDeEntrada>
+        <horaDeSalida>07:00</horaDeSalida>
+        <matricula>301</matricula>
+    </horarioDeTrabajo>
+    <horarioDeTrabajo>
+        <diaDeTrabajo>lunes</diaDeTrabajo>
+        <horaDeEntrada>13:00</horaDeEntrada>
+        <horaDeSalida>21:00</horaDeSalida>
+        <matricula>3100</matricula>
+    </horarioDeTrabajo>
+    <horarioDeTrabajo>
+        <diaDeTrabajo>martes</diaDeTrabajo>
+        <horaDeEntrada>13:00</horaDeEntrada>
+        <horaDeSalida>21:00</horaDeSalida>
+        <matricula>3100</matricula>
+    </horarioDeTrabajo>
+    <horarioDeTrabajo>
+        <diaDeTrabajo>sabado</diaDeTrabajo>
+        <horaDeEntrada>10:00</horaDeEntrada>
+        <horaDeSalida>23:00</horaDeSalida>
+        <matricula>3100</matricula>
+    </horarioDeTrabajo>
+</horariosDeTrabajo>

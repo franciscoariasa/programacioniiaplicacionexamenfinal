@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+- phpMyAdmin XML Dump
+- version 4.8.3
+- https://www.phpmyadmin.net
+-
+- Servidor: 127.0.0.1:3306
+- Tiempo de generación: 20-02-2019 a las 09:06:34
+- Versión del servidor: 5.7.21
+- Versión de PHP: 5.6.35
+-->
+
+<pma_xml_export version="1.0" xmlns:pma="https://www.phpmyadmin.net/some_doc_url/">
+    <!--
+    - Structure schemas
+    -->
+    <pma:structure_schemas>
+        <pma:database name="clinica" collation="latin1_spanish_ci" charset="latin1">
+            <pma:table name="afiliaciones">
+                CREATE TABLE `afiliaciones` (
+                  `dni` int(8) NOT NULL,
+                  `Cuit` int(11) NOT NULL,
+                  `plan` varchar(45) COLLATE latin1_spanish_ci NOT NULL,
+                  `fecha_de_afiliacion` date NOT NULL,
+                  KEY `FK_dni` (`dni`),
+                  KEY `FK_Cuit` (`Cuit`)
+                ) ENGINE=MyISAM DEFAULT CHARSET=latin1 COLLATE=latin1_spanish_ci;
+            </pma:table>
+            <pma:table name="horariosdetrabajo">
+                CREATE TABLE `horariosdetrabajo` (
+                  `matricula` int(8) NOT NULL,
+                  `diaDeTrabajo` varchar(45) COLLATE latin1_spanish_ci NOT NULL,
+                  `horaDeEntrada` time NOT NULL,
+                  `horaDeSalida` time NOT NULL,
+                  KEY `FK_matricula` (`matricula`)
+                ) ENGINE=MyISAM DEFAULT CHARSET=latin1 COLLATE=latin1_spanish_ci;
+            </pma:table>
+            <pma:table name="medicos">
+                CREATE TABLE `medicos` (
+                  `matricula` int(8) NOT NULL,
+                  `nombre` varchar(45) COLLATE latin1_spanish_ci NOT NULL,
+                  `apellido` varchar(45) COLLATE latin1_spanish_ci NOT NULL,
+                  `especialidad` varchar(45) COLLATE latin1_spanish_ci NOT NULL,
+                  `telefono` bigint(10) NOT NULL,
+                  `correo` varchar(45) COLLATE latin1_spanish_ci NOT NULL
+                ) ENGINE=MyISAM DEFAULT CHARSET=latin1 COLLATE=latin1_spanish_ci;
+            </pma:table>
+            <pma:table name="obrassociales">
+                CREATE TABLE `obrassociales` (
+                  `Cuit` int(11) NOT NULL,
+                  `nombre` varchar(45) COLLATE latin1_spanish_ci NOT NULL,
+                  `direccion` varchar(45) COLLATE latin1_spanish_ci NOT NULL,
+                  `telefono` bigint(11) NOT NULL
+                ) ENGINE=MyISAM DEFAULT CHARSET=latin1 COLLATE=latin1_spanish_ci;
+            </pma:table>
+            <pma:table name="pacientes">
+                CREATE TABLE `pacientes` (
+                  `dni` int(8) NOT NULL,
+                  `nombre` varchar(45) COLLATE latin1_spanish_ci NOT NULL,
+                  `apellido` varchar(45) COLLATE latin1_spanish_ci NOT NULL,
+                  `mutual` varchar(45) COLLATE latin1_spanish_ci NOT NULL,
+                  `fechaDeNacimiento` date NOT NULL,
+                  `direccion` varchar(45) COLLATE latin1_spanish_ci NOT NULL,
+                  `telefono` bigint(10) NOT NULL
+                ) ENGINE=MyISAM DEFAULT CHARSET=latin1 COLLATE=latin1_spanish_ci;
+            </pma:table>
+            <pma:table name="prestaciones">
+                CREATE TABLE `prestaciones` (
+                  `matricula` int(8) NOT NULL,
+                  `Cuit` int(11) NOT NULL,
+                  `fecha_ingreso` date NOT NULL,
+                  KEY `FK_matricula` (`matricula`) USING BTREE,
+                  KEY `FK_Cuit` (`Cuit`) USING BTREE
+                ) ENGINE=MyISAM DEFAULT CHARSET=latin1 COLLATE=latin1_spanish_ci;
+            </pma:table>
+            <pma:table name="turnos">
+                CREATE TABLE `turnos` (
+                  `codigo` int(9) NOT NULL AUTO_INCREMENT,
+                  `matricula` int(8) NOT NULL,
+                  `dni` int(8) NOT NULL,
+                  `motivo` varchar(50) COLLATE latin1_spanish_ci NOT NULL,
+                  `fechaHora` datetime NOT NULL,
+                  PRIMARY KEY (`codigo`),
+                  KEY `FK_matricula` (`matricula`),
+                  KEY `FK_dni` (`dni`)
+                ) ENGINE=MyISAM AUTO_INCREMENT=4 DEFAULT CHARSET=latin1 COLLATE=latin1_spanish_ci;
+            </pma:table>
+            <pma:table name="usuarios">
+                CREATE TABLE `usuarios` (
+                  `id` int(11) NOT NULL AUTO_INCREMENT,
+                  `usuario` varchar(30) COLLATE latin1_spanish_ci NOT NULL,
+                  `contrasenia` varchar(45) COLLATE latin1_spanish_ci NOT NULL,
+                  `esAdmin` tinyint(1) NOT NULL,
+                  PRIMARY KEY (`id`)
+                ) ENGINE=MyISAM AUTO_INCREMENT=3 DEFAULT CHARSET=latin1 COLLATE=latin1_spanish_ci;
+            </pma:table>
+        </pma:database>
+    </pma:structure_schemas>
+
+    <!--
+    - Base de datos: 'clinica'
+    -->
+    <database name="clinica">
+        <!-- Tabla afiliaciones -->
+        <!-- Tabla horariosdetrabajo -->
+        <table name="horariosdetrabajo">
+            <column name="matricula">300</column>
+            <column name="diaDeTrabajo">martes</column>
+            <column name="horaDeEntrada">15:00:00</column>
+            <column name="horaDeSalida">22:00:00</column>
+        </table>
+        <table name="horariosdetrabajo">
+            <column name="matricula">3100</column>
+            <column name="diaDeTrabajo">lunes</column>
+            <column name="horaDeEntrada">13:00:00</column>
+            <column name="horaDeSalida">21:00:00</column>
+        </table>
+        <table name="horariosdetrabajo">
+            <column name="matricula">3100</column>
+            <column name="diaDeTrabajo">martes</column>
+            <column name="horaDeEntrada">13:00:00</column>
+            <column name="horaDeSalida">21:00:00</column>
+        </table>
+        <table name="horariosdetrabajo">
+            <column name="matricula">301</column>
+            <column name="diaDeTrabajo">lunes </column>
+            <column name="horaDeEntrada">18:00:00</column>
+            <column name="horaDeSalida">04:00:00</column>
+        </table>
+        <table name="horariosdetrabajo">
+            <column name="matricula">301</column>
+            <column name="diaDeTrabajo">sabado</column>
+            <column name="horaDeEntrada">21:00:00</column>
+            <column name="horaDeSalida">07:00:00</column>
+        </table>
+        <table name="horariosdetrabajo">
+            <column name="matricula">3100</column>
+            <column name="diaDeTrabajo">sabado</column>
+            <column name="horaDeEntrada">10:00:00</column>
+            <column name="horaDeSalida">23:00:00</column>
+        </table>
+        <table name="horariosdetrabajo">
+            <column name="matricula">300</column>
+            <column name="diaDeTrabajo">miercoles</column>
+            <column name="horaDeEntrada">05:00:00</column>
+            <column name="horaDeSalida">17:00:00</column>
+        </table>
+        <!-- Tabla medicos -->
+        <table name="medicos">
+            <column name="matricula">300</column>
+            <column name="nombre">Raul</column>
+            <column name="apellido">Alvarez</column>
+            <column name="especialidad">cardiólogo</column>
+            <column name="telefono">4399022</column>
+            <column name="correo">raul_alvarez@gmail.com</column>
+        </table>
+        <table name="medicos">
+            <column name="matricula">301</column>
+            <column name="nombre">jachim</column>
+            <column name="apellido">vustamente</column>
+            <column name="especialidad">urologo</column>
+            <column name="telefono">8020202</column>
+            <column name="correo">j_vustamante</column>
+        </table>
+        <table name="medicos">
+            <column name="matricula">302</column>
+            <column name="nombre">Raul</column>
+            <column name="apellido">Manzanas</column>
+            <column name="especialidad">pediatra</column>
+            <column name="telefono">82020202</column>
+            <column name="correo">raul_:manzanas@yahoo.com</column>
+        </table>
+        <table name="medicos">
+            <column name="matricula">3100</column>
+            <column name="nombre">Damian</column>
+            <column name="apellido">Puerta</column>
+            <column name="especialidad">otorrinolaringologo</column>
+            <column name="telefono">4700102</column>
+            <column name="correo">dami_puerta89@yahoo.com</column>
+        </table>
+        <table name="medicos">
+            <column name="matricula">3200</column>
+            <column name="nombre">sergio</column>
+            <column name="apellido">santaella</column>
+            <column name="especialidad">otorrinolaringologo</column>
+            <column name="telefono">35002910</column>
+            <column name="correo">sSantaella@hotmail.es</column>
+        </table>
+        <!-- Tabla obrassociales -->
+        <!-- Tabla pacientes -->
+        <table name="pacientes">
+            <column name="dni">28000111</column>
+            <column name="nombre">eliseo</column>
+            <column name="apellido">padilla</column>
+            <column name="mutual">osde</column>
+            <column name="fechaDeNacimiento">1994-04-14</column>
+            <column name="direccion">catitas 1900</column>
+            <column name="telefono">8200202</column>
+        </table>
+        <table name="pacientes">
+            <column name="dni">33500199</column>
+            <column name="nombre">yazmin</column>
+            <column name="apellido">oliva</column>
+            <column name="mutual">osep</column>
+            <column name="fechaDeNacimiento">2004-05-14</column>
+            <column name="direccion">tucuman 778</column>
+            <column name="telefono">48001002</column>
+        </table>
+        <table name="pacientes">
+            <column name="dni">34000111</column>
+            <column name="nombre">matias</column>
+            <column name="apellido">damien</column>
+            <column name="mutual">osplad</column>
+            <column name="fechaDeNacimiento">1989-06-16</column>
+            <column name="direccion">chacabuco 1000</column>
+            <column name="telefono">8009292</column>
+        </table>
+        <!-- Tabla prestaciones -->
+        <!-- Tabla turnos -->
+        <table name="turnos">
+            <column name="codigo">1</column>
+            <column name="matricula">300</column>
+            <column name="dni">28000111</column>
+            <column name="motivo">traqueola</column>
+            <column name="fechaHora">2019-04-20 15:00:00</column>
+        </table>
+        <table name="turnos">
+            <column name="codigo">2</column>
+            <column name="matricula">301</column>
+            <column name="dni">33500199</column>
+            <column name="motivo">pendicitis</column>
+            <column name="fechaHora">2018-04-13 15:00:00</column>
+        </table>
+        <!-- Tabla usuarios -->
+        <table name="usuarios">
+            <column name="id">1</column>
+            <column name="usuario">administrador</column>
+            <column name="contrasenia">81dc9bdb52d04dc20036dbd8313ed055</column>
+            <column name="esAdmin">1</column>
+        </table>
+        <table name="usuarios">
+            <column name="id">2</column>
+            <column name="usuario">medico</column>
+            <column name="contrasenia">81dc9bdb52d04dc20036dbd8313ed055</column>
+            <column name="esAdmin">0</column>
+        </table>
+    </database>
+</pma_xml_export>

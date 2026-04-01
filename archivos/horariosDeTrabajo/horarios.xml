@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<horariosDeTrabajo>
+    <horarioDeTrabajo>
+        <diaDeTrabajo>martes</diaDeTrabajo>
+        <horaDeEntrada>15:00</horaDeEntrada>
+        <horaDeSalida>22:00</horaDeSalida>
+        <matricula>300</matricula>
+    </horarioDeTrabajo>
+</horariosDeTrabajo>
