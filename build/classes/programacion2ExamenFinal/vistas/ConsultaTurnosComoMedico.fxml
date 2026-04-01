@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane id="AnchorPane" prefHeight="700.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/10.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="programacion2ExamenFinal.vistas.ControladorDeConsultaDeTurnosComoMedico">
+   <children>
+      <AnchorPane layoutY="631.0" prefHeight="69.0" prefWidth="813.0" styleClass="anchor-pane" stylesheets="@../hojasEstilo/login.css">
+         <children>
+            <Button layoutX="341.0" layoutY="18.0" mnemonicParsing="false" onAction="#btVolver" prefHeight="34.0" prefWidth="100.0" styleClass="boton-conexion-salir" stylesheets="@../hojasEstilo/login.css" text="Volver">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+      <AnchorPane prefHeight="77.0" prefWidth="813.0" styleClass="anchor-pane" stylesheets="@../hojasEstilo/login.css">
+         <children>
+            <Label fx:id="lbBuscar" layoutX="513.0" layoutY="-3.0" prefHeight="77.0" prefWidth="298.0" styleClass="label-font" stylesheets="@../hojasEstilo/login.css" />
+            <TextField fx:id="tfBuscar" layoutX="330.0" layoutY="38.0" onKeyTyped="#tfBuscar" prefHeight="27.0" prefWidth="176.0" />
+            <Label layoutX="14.0" layoutY="1.0" prefHeight="27.0" prefWidth="290.0" styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" text="Cantidad de Turnos">
+               <font>
+                  <Font size="13.0" />
+               </font>
+            </Label>
+            <HBox layoutX="1.0" layoutY="33.0" spacing="5.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#btCuantosTurnosPorEspecialidad" prefHeight="38.0" prefWidth="117.0" styleClass="boton-contrasenia-olvidada" stylesheets="@../hojasEstilo/login.css" text="Por Especialidad" />
+                  <Button mnemonicParsing="false" onAction="#btCuantosTurnosPorPaciente" prefHeight="37.0" prefWidth="100.0" styleClass="boton-contrasenia-olvidada" stylesheets="@../hojasEstilo/login.css" text="Por paciente" />
+                  <Button mnemonicParsing="false" onAction="#btCuantosTurnosPorMedico" prefHeight="37.0" prefWidth="89.0" styleClass="boton-contrasenia-olvidada" stylesheets="@../hojasEstilo/login.css" text="Por médico" />
+               </children>
+            </HBox>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="-1.0" layoutY="76.0" prefHeight="557.0" prefWidth="813.0">
+         <children>
+            <SplitPane dividerPositions="0.4759556103575832" layoutX="14.0" layoutY="14.0" prefHeight="557.0" prefWidth="813.0" stylesheets="@../hojasEstilo/login.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+               <items>
+                  <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+                     <children>
+                        <TableView fx:id="tbTurnos" layoutX="14.0" layoutY="14.0" prefHeight="200.0" prefWidth="200.0" stylesheets="@../hojasEstilo/tabla.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                           <columns>
+                              <TableColumn fx:id="tbcCodigo" prefWidth="70.0" text="Codigo" />
+                              <TableColumn fx:id="tbcMatricula" prefWidth="84.0" text="Matricula" />
+                              <TableColumn fx:id="tbcDni" prefWidth="106.0" text="Dni" />
+                              <TableColumn fx:id="tbcEspecialidad" prefWidth="75.0" text="Especialidad" />
+                           </columns>
+                           <columnResizePolicy>
+                              <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                           </columnResizePolicy>
+                        </TableView>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0" styleClass="anchor-pane" stylesheets="@../hojasEstilo/login.css">
+                     <children>
+                        <Label layoutX="59.0" layoutY="10.0" prefHeight="21.0" prefWidth="207.0" styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" text="Información:">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                        <GridPane layoutX="27.0" layoutY="47.0" prefHeight="478.0" prefWidth="422.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="47.0">
+                           <columnConstraints>
+                              <ColumnConstraints hgrow="SOMETIMES" maxWidth="206.0" minWidth="10.0" prefWidth="161.0" />
+                              <ColumnConstraints hgrow="SOMETIMES" maxWidth="318.0" minWidth="10.0" prefWidth="261.0" />
+                           </columnConstraints>
+                           <rowConstraints>
+                              <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                              <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                              <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                              <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                              <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                              <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                              <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                              <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                              <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                              <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                           </rowConstraints>
+                           <children>
+                              <Label styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" text="Código">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" text="Matricula" GridPane.rowIndex="1">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" text="Nombre del Medico" GridPane.rowIndex="2">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" text="Apellido del Medico" GridPane.rowIndex="3">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" text="Especialidad" GridPane.rowIndex="4">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" text="Dni" GridPane.rowIndex="5">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" text="Nombre del Paciente" GridPane.rowIndex="6">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" text="Apellido del Paciente" GridPane.rowIndex="7">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" text="Motivo" GridPane.rowIndex="8">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" text="FechaHora" GridPane.rowIndex="9">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lbCodigo" prefHeight="35.0" prefWidth="248.0" styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" GridPane.columnIndex="1">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lbMatricula" prefHeight="41.0" prefWidth="246.0" styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lbNombreMedico" prefHeight="37.0" prefWidth="249.0" styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lbApellidoMedico" prefHeight="33.0" prefWidth="246.0" styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" GridPane.columnIndex="1" GridPane.rowIndex="3">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lbEspecialidad" prefHeight="38.0" prefWidth="244.0" styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" GridPane.columnIndex="1" GridPane.rowIndex="4">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lbDni" prefHeight="40.0" prefWidth="239.0" styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" GridPane.columnIndex="1" GridPane.rowIndex="5">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lbNombrePaciente" prefHeight="38.0" prefWidth="234.0" styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" GridPane.columnIndex="1" GridPane.rowIndex="6">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lbApellidoPaciente" prefHeight="37.0" prefWidth="230.0" styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" GridPane.columnIndex="1" GridPane.rowIndex="7">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lbMotivo" prefHeight="37.0" prefWidth="232.0" styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" GridPane.columnIndex="1" GridPane.rowIndex="8">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lbFechaHora" prefHeight="34.0" prefWidth="229.0" styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" GridPane.columnIndex="1" GridPane.rowIndex="9">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </GridPane>
+                     </children>
+                  </AnchorPane>
+               </items>
+            </SplitPane>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

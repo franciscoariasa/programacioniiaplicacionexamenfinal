@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" styleClass="anchor-pane" stylesheets="@../hojasEstilo/login.css" xmlns="http://javafx.com/javafx/10.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="programacion2ExamenFinal.vistas.ControladorDeReporteDeTurnos">
+   <children>
+      <Label layoutX="150.0" layoutY="26.0" prefHeight="45.0" prefWidth="301.0" styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" text="Por favor, seleccione fechas-horas:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="50.0" layoutY="128.0" prefHeight="45.0" prefWidth="74.0" styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" text="Desde">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="50.0" layoutY="201.0" prefHeight="45.0" prefWidth="74.0" styleClass="label-usuario-pass" stylesheets="@../hojasEstilo/login.css" text="Hasta">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="tfDesde" layoutX="194.0" layoutY="135.0" prefHeight="34.0" prefWidth="338.0" />
+      <TextField fx:id="tfHasta" layoutX="194.0" layoutY="206.0" prefHeight="34.0" prefWidth="338.0" />
+      <HBox layoutX="164.0" layoutY="327.0" spacing="15.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#btGenerarReporte" prefHeight="45.0" prefWidth="143.0" styleClass="boton-conexion-salir" stylesheets="@../hojasEstilo/login.css" text="Generar Reporte">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#btCancelar" prefHeight="45.0" prefWidth="143.0" styleClass="boton-conexion-salir" stylesheets="@../hojasEstilo/login.css" text="Cancelar">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>

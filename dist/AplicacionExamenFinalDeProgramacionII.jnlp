@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<jnlp spec="1.0" xmlns:jfx="http://javafx.com" href="AplicacionExamenFinalDeProgramacionII.jnlp">
+  <information>
+    <title>AplicacionExamenFinalDeProgramacionII</title>
+    <vendor>F</vendor>
+    <description>null</description>
+    <offline-allowed/>
+  </information>
+  <resources>
+    <j2se version="1.6+" href="http://java.sun.com/products/autodl/j2se"/>
+    <jar href="AplicacionExamenFinalDeProgramacionII.jar" size="261183" download="eager" />
+    <jar href="lib\activation.jar" size="124315" download="eager" />
+    <jar href="lib\commons-beanutils-1.8.2.jar" size="231891" download="eager" />
+    <jar href="lib\commons-codec-1.11.jar" size="335042" download="eager" />
+    <jar href="lib\commons-collections-3.2.1.jar" size="575389" download="eager" />
+    <jar href="lib\commons-digester-2.1.jar" size="196768" download="eager" />
+    <jar href="lib\commons-javaflow-20060411.jar" size="96529" download="eager" />
+    <jar href="lib\commons-logging-1.1.1.jar" size="60686" download="eager" />
+    <jar href="lib\controlsfx-8.40.14.jar" size="1215643" download="eager" />
+    <jar href="lib\controlsfx-samples-8.40.14.jar" size="725707" download="eager" />
+    <jar href="lib\fxsampler-1.0.10.jar" size="30882" download="eager" />
+    <jar href="lib\groovy-all-1.7.5.jar" size="5482221" download="eager" />
+    <jar href="lib\iText-2.1.7.jar" size="1130070" download="eager" />
+    <jar href="lib\jasperreports-4.7.1.jar" size="3998149" download="eager" />
+    <jar href="lib\jasperreports-javaflow-4.7.1.jar" size="4041522" download="eager" />
+    <jar href="lib\java-time-backport-1.0.0.jar" size="498008" download="eager" />
+    <jar href="lib\jaxb-api.jar" size="100609" download="eager" />
+    <jar href="lib\jaxb-impl.jar" size="1110396" download="eager" />
+    <jar href="lib\jaxb-xjc.jar" size="3476101" download="eager" />
+    <jar href="lib\jaxb1-impl.jar" size="1083178" download="eager" />
+    <jar href="lib\jfoenix-9.0.8.jar" size="2419463" download="eager" />
+    <jar href="lib\jfr.jar" size="560581" download="eager" />
+    <jar href="lib\jfxswt.jar" size="33932" download="eager" />
+    <jar href="lib\jsr173_1.0_api.jar" size="45537" download="eager" />
+    <jar href="lib\localedata.jar" size="2204371" download="eager" />
+    <jar href="lib\mysql-connector-java-5.1.23-bin.jar" size="834126" download="eager" />
+    <jar href="lib\mysql-connector-java-8.0.12.jar" size="2020431" download="eager" />
+    <jar href="lib\openjfx-dialogs-1.0.2.jar" size="148557" download="eager" />
+    <jar href="lib\org-netbeans-modules-javawebstart-anttasks.jar" size="67403" download="eager" />
+    <jar href="lib\png-encoder-1.5.jar" size="18117" download="eager" />
+    <jar href="lib\poi-3.7.jar" size="1675036" download="eager" />
+    <jar href="lib\testng-6.8.1-dist.jar" size="899661" download="eager" />
+  </resources>
+  <applet-desc  width="800" height="600" main-class="com.javafx.main.NoJavaFXFallback"  name="AplicacionExamenFinalDeProgramacionII" >
+    <param name="requiredFXVersion" value="8.0+"/>
+  </applet-desc>
+  <jfx:javafx-desc  width="800" height="600" main-class="programacion2ExamenFinal.AppPrincipal"  name="AplicacionExamenFinalDeProgramacionII" />
+  <update check="always"/>
+</jnlp>

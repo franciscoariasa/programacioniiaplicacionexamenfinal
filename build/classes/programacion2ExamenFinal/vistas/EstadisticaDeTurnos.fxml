@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="450.0" prefWidth="690.0" stylesheets="@../hojasEstilo/login.css" xmlns="http://javafx.com/javafx/10.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="programacion2ExamenFinal.vistas.ControladorDeEstadisticasDeTurnos">
+   <children>
+      <BarChart fx:id="barChart" layoutX="14.0" layoutY="7.0" prefHeight="450.0" prefWidth="640.0" stylesheets="@../hojasEstilo/login.css" title="Cantidad de turnos" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+        <xAxis>
+          <CategoryAxis label="Meses" side="BOTTOM" styleClass="label-usuario-pass" fx:id="xAxis">
+               <tickLabelFont>
+                  <Font size="10.0" />
+               </tickLabelFont></CategoryAxis>
+        </xAxis>
+        <yAxis>
+          <NumberAxis side="LEFT" stylesheets="@../hojasEstilo/login.css" />
+        </yAxis>
+         <styleClass>
+            <String fx:value="anchor-pane" />
+            <String fx:value="left-container" />
+         </styleClass>
+      </BarChart>
+   </children>
+   <styleClass>
+      <String fx:value="anchor-pane" />
+      <String fx:value="left-container" />
+   </styleClass>
+</AnchorPane>
